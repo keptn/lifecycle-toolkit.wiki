@@ -29,7 +29,7 @@ _Check out repository_
 _Install PodTatoHead_
 - [ ] `cd lifecycle-controller/examples/podtatohead-deployment`
 - [ ] `kubectl create namespace podtato-kubectl`
-- [ ] `kubectl config set-context --current --namespace podtato-kubectl``
+- [ ] `kubectl config set-context --current --namespace podtato-kubectl`
 - [ ] `kubectl apply -f .`
 
 _Verification Commands_
@@ -46,7 +46,7 @@ _Change Manifest and apply_
 * Select one of the workloads in the manifest of the podtatohead installation
 * Remove the pre-deployment checks
 * Increment the Version Number of the workload
-- [ ] Re-apply the manifest: `kubectl apply -f .``
+- [ ] Re-apply the manifest: `kubectl apply -f .`
 
 _Verification Commands_
 * `kubectl get keptnworkloadinstances --all`
@@ -65,6 +65,7 @@ _Verification_
 
 # Trigger the Release
 
+- [ ] Merge the release-please PR
 
 # Final steps
 
