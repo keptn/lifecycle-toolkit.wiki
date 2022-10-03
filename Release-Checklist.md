@@ -21,11 +21,46 @@ _Verification Commands_
 _Verification_
 - [ ] keptn-scheduler and klc-controller-manager Pods are running
 
+**Install a sample application**
+
+_Check out repository_
+- [ ] `git@github.com:keptn-sandbox/lifecycle-controller.git`
+
+_Install PodTatoHead_
+- [ ] `cd lifecycle-controller/examples/podtatohead-deployment`
+- [ ] `kubectl create namespace podtato-kubectl`
+- [ ] `kubectl config set-context --current --namespace podtato-kubectl``
+- [ ] `kubectl apply -f .`
+
+_Verification Commands_
+* `kubectl get keptnworkloadinstances --all`
+* `kubectl get pods`
+
+_Verification_
+- [ ] Pre-Deployment Tasks are running (pods get started)
+- [ ] After Pre-Deployment Tasks have finished, Pre-Deployment is succeeded
+- [ ] After Deployment has succeeded, Post-Deployment gets started and finishes
+
+**Remove pre-deployment tasks of applications**
+_Change Manifest and apply_
+* Select one of the workloads in the manifest of the podtatohead installation
+* Remove the pre-deployment checks
+* Increment the Version Number of the workload
+- [ ] Re-apply the manifest: `kubectl apply -f .``
+
+_Verification Commands_
+* `kubectl get keptnworkloadinstances --all`
+* `kubectl describe keptnworkloadinstances <e.g. podtato-head-podtato-head-entry-0.4.0>`
+
+_Verification_
+- [ ] There are no pre- and post-deployment tasks in the state and spec of the workload instance
+- [ ] The correct version of the workload is displayed
+- [ ] The workload deployment is working
+
 **Upgrade test from version `x-1` to version `x`**
 
 - [ ] Verify that all breaking changes are reported in the Changelog
 - [ ] Test the Podtato example and make sure it works
-
 
 
 # Trigger the Release
