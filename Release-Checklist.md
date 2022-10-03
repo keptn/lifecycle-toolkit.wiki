@@ -12,8 +12,8 @@ _Get Build Artifacts_
 
 _Install cert-manager and lifecycle controller_
 - [ ] `kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml`
-- [ ] `kubectl apply -f ./keptn-lifecycle-operator-manifest/release.yaml
-- [ ] `kubectl apply -f ./lfc-scheduler/release.yaml
+- [ ] `kubectl apply -f ./keptn-lifecycle-operator-manifest/release.yaml`
+- [ ] `kubectl apply -f ./lfc-scheduler/release.yaml`
 
 _Verification Commands_
 * `kubectl get pods -n keptn-lifecycle-controller-system`
