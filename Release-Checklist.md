@@ -1,4 +1,4 @@
-This document describes the process currently required how to create a new release.
+This document describes the process currently used to create a new release.
 
 # Upgrade test from version `x-1` to version `x`
 
